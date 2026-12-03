@@ -1,15 +1,15 @@
 {
-  "started_at": "2026-12-02T11:59:28.460760+00:00",
-  "finished_at": "2026-12-02T12:00:01.201450+00:00",
+  "started_at": "2026-12-03T15:12:45.674149+00:00",
+  "finished_at": "2026-12-03T15:13:35.341015+00:00",
   "ok": true,
   "code_version": "c0073c388562",
   "model_version": "3",
-  "target_day": "2026-12-03",
+  "target_day": "2026-12-04",
   "stages": [
     {
       "name": "eia",
       "ok": true,
-      "seconds": 0.4898623700000009,
+      "seconds": 0.879946590000003,
       "detail": {
         "files_checked": 1,
         "downloaded": 1,
@@ -20,7 +20,7 @@
     {
       "name": "weather",
       "ok": true,
-      "seconds": 24.253996366,
+      "seconds": 40.83038358299999,
       "detail": {
         "downloaded": 147,
         "skipped": 0,
@@ -32,7 +32,7 @@
     {
       "name": "build",
       "ok": true,
-      "seconds": 5.857604437999996,
+      "seconds": 5.6677040860000005,
       "detail": {
         "passed": 52,
         "failed": 0
@@ -42,25 +42,25 @@
     {
       "name": "forecast",
       "ok": true,
-      "seconds": 1.7663779509999955,
+      "seconds": 2.1187293849999946,
       "detail": {
-        "target_day": "2026-12-03",
-        "rows": 0,
-        "late_rows": 0,
+        "target_day": "2026-12-04",
+        "rows": 240,
+        "late_rows": 120,
         "null_forecasts": 0,
-        "skipped_existing": true,
-        "leak_checked_cells": 0
+        "skipped_existing": false,
+        "leak_checked_cells": 4495
       },
       "error": null
     },
     {
       "name": "score",
       "ok": true,
-      "seconds": 0.32061607099999634,
+      "seconds": 0.10130467800000531,
       "detail": {
         "leaderboard_rows": 20,
-        "daily_rows": 1350,
-        "forecast_rows": 16809
+        "daily_rows": 1370,
+        "forecast_rows": 17049
       },
       "error": null
     }
